@@ -1,6 +1,6 @@
 # Play Store Checklist
 
-An agent skill for shipping an Android app to Google Play without the submission bouncing.
+The skill to install before you start building an Android app, not after Play rejects it.
 
 Point a coding agent at your app's repository and at this skill. It reads the app, asks the owner only the questions that app actually raises, then runs the checks in order and reports PASS, FAIL or CANNOT TELL with a source for every line. Nothing is filled in from a guess.
 
