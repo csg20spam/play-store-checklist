@@ -74,4 +74,4 @@ Not affiliated with Google. "Google Play" and "Android" are trademarks of Google
 
 ## Support
 
-Built and maintained under the StackClub name. If it saves you a rejection, you can [buy a coffee](https://docs.google.com/forms/d/1JYq1sNwvzAa0nlSED-1icc7PQmAUimxWHAplwwsm1bA/viewform).
+Built and maintained under the StackClub name. If it saves you a rejection, you can [buy a coffee](https://docs.google.com/forms/d/e/1FAIpQLSdPHHrD8nkJtC-MDKsFbrYFtiKDK3nrjE9J5nkrF8OJQ98WmA/viewform).
