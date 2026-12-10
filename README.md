@@ -28,10 +28,7 @@ references/store-listing.md       Parts 7-8: listing copy, screenshots and graph
 references/release-checklist.md   Parts 9-10: submission, staged rollout, rejection recovery, and what this file cannot know
 references/traps.md               Part 11: traps that commonly catch people
 references/sources.md             Part 12: every source URL, and the companion tools
-examples/example-report.md        a full worked report on a sample app, filled in end to end
 ```
-
-A worked report is worth more than a description: [examples/example-report.md](examples/example-report.md) is one, filled in for a made-up app so you can see the shape, the labels and the questions before you run it on yours.
 
 ## Install
 
@@ -42,10 +39,6 @@ git clone https://github.com/csg20spam/play-store-checklist.git
 ```
 
 For a Claude Code style setup that is `~/.claude/skills/play-store-checklist/`. For anything else, put the folder wherever that agent keeps skills, or paste `SKILL.md` into its standing instructions and keep the `references/` folder next to it.
-
-**Where it runs.** Plain Markdown: no scripts, no dependencies, nothing to install beyond the folder. It is laid out as a skill for Claude Code style setups, and any agent that can read your repository and run commands can follow it.
-
-**What it does not do.** It has no Play Console access and never uploads or submits anything. It cannot read your Console state, so it asks you for the few values it needs from there. It does not replace your own read of the Google pages it cites.
 
 Then say, in your app's repository:
 
@@ -81,6 +74,4 @@ Not affiliated with Google. "Google Play" and "Android" are trademarks of Google
 
 ## Support
 
-Built and maintained under the StackClub name. If it saves you a rejection, you can [buy a coffee](https://docs.google.com/forms/d/e/1FAIpQLSdPHHrD8nkJtC-MDKsFbrYFtiKDK3nrjE9J5nkrF8OJQ98WmA/viewform). That form asks you to sign in with Google first, and asks for nothing else.
-
-The books are public: [what comes in, what goes out, and the bills behind it](https://stackclub-books.netlify.app/).
+Built and maintained by StackClub. The [public books](https://stackclub-books.netlify.app/) show what comes in and what goes out, so start there. If it saves you a rejection, you can [buy a coffee](https://docs.google.com/forms/d/e/1FAIpQLSdPHHrD8nkJtC-MDKsFbrYFtiKDK3nrjE9J5nkrF8OJQ98WmA/viewform).
