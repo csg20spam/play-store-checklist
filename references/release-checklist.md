@@ -14,6 +14,7 @@ Run in order. Report to the owner as a short list: PASS, FAIL or CANNOT TELL, on
 8. Both reviews ran on the change set, every finding fixed or accepted in writing. (Part 1)
 9. `DEV-NOTES.md` is current: the version code, what changed in this build, which Console declarations changed, any new owner decision, and every intake answer, each with its date.
 10. Every Console declaration matches that list: ads, advertising ID, Data safety, account deletion, audience, rating, financial features, sensitive permissions, and trader status. UNRESOLVED items named. (Part 3)
+    - For Data safety, attach a package-level matrix: candidate plus applicable versions/configurations presently distributed on Google Play, where present by track/rollout/region, the SDK versions that are packaged, the code paths and defaults that activate them, off-device data, purposes, and changes required in the form. Check track applicability against [Google’s Data safety guidance](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en): closed, open and production tracks are covered; apps exclusively on internal testing are exempt from the form. Mark unknown versions or behaviours as CANNOT TELL. The global form covers the sum of practices across all applicable versions currently distributed on Play worldwide. If a practice is required for any covered users, do not mark it optional. A candidate diff is not a package-level answer.
 11. The privacy policy is live, public, HTTPS, linked in the listing and inside the app, and its rows match the Data safety answers. (Part 4)
 12. If Google sign-in or Drive is in the build: audience chosen, scopes declared, branding published, domain verified, and the **Google-held app signing** SHA-1 registered, not the upload certificate. (Parts 5 and 6, 2.5)
 13. Listing copy written from the feature list in the dev notes, every sentence backed by a feature in this build, every limit and ban checked. (Part 7)
@@ -23,13 +24,15 @@ Run in order. Report to the owner as a short list: PASS, FAIL or CANNOT TELL, on
 
 ### After you submit
 
-The release is not finished at the submit button. These five steps are part of the work, and each one gets recorded in the dev notes.
+The release is not finished at the submit button. These six steps are part of the work, and each one gets recorded in the dev notes.
 
 1. **Submit for review**, and say which track, which countries, and whether it is a staged rollout with a percentage. Record the submission time. Review time is not a promise, so quote what the Console shows rather than a remembered figure.
 2. **Answer a policy request.** A review can come back asking for a test login, a video, a justification or a declaration. Read exactly what was asked, answer only that, and put the reply in front of the owner if it commits them to anything. Record the question and the answer.
 3. **Watch a staged rollout.** If rolling out in stages, watch the crash rate and the ratings before raising the percentage. Stopping a rollout is a normal tool, not a failure, and it is far easier than pulling back a full release.
 4. **Recover from a rejection.** A rejection is not the end of the release. Read the policy status email, find the specific policy it names, fix that thing, then resubmit. An appeal exists and is worth using when the rejection is wrong; resubmitting the same build with no change is not. Record what was rejected, what changed, and the new submission.
-5. **Confirm public availability.** After approval, open the Play listing on a device that has never installed the app. Check that the new version is offered, the screenshots and copy are the new ones, and there is no "not available on your device" surprise. That is the only check that proves the release landed.
+5. **Confirm public availability.** After approval, open the Play listing on a device that has never installed the app. Check that the new version is offered, the screenshots and copy are the new ones, and there is no "not available on your device" surprise. Record the result as public availability evidence.
+
+6. **Read declarations back after publication.** Record the exact package, country, time, version served (if verifiable), Console declaration/review status, and, where publicly available, the ads badge, Data safety and privacy URL. For non-public test builds, verify access and the offered build with an eligible tester; do not treat this as public listing readback. Compare to the owner-approved answers and device behaviour. Treat “approved wording,” “saved in Console,” “submitted,” and “visible on the public listing” as distinct statuses. If the store view is stale or access is missing, do not close the verification item.
 
 ---
 
