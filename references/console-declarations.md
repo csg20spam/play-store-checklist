@@ -25,9 +25,9 @@ So: derive every answer from what the build contains and what the code does, sho
 
 **Play requirement.**
 
-- Say yes if the app shows ads of any kind, including ads from a mediation SDK, house ads and cross-promotion.
+- Say yes if the app shows ads of any kind, including ads from a mediation SDK and house ads promoting your other apps. If there are no ads and your only cross-promotion is a main-menu More Apps link that is not embedded in or disruptive to gameplay, Google gives that as an example for answering No. See https://support.google.com/googleplay/android-developer/answer/9859455?hl=en.
 - Answer from the build: search the dependency list and the merged manifest for an ads SDK and its application ID, and check whether any screen renders an ad unit.
-- Keep it consistent with the listing's "Contains ads" badge, the Advertising ID declaration (3.4) and the Data safety row for device or other IDs shared for advertising. Three places that disagree is the most common self-inflicted rejection.
+- Keep it consistent with the listing's "Contains ads" badge, the Advertising ID declaration (3.4) and the evidence-based Data safety rows for device or other IDs collected or shared for advertising, where applicable.
 - Ad behaviour itself is policy: no repeated interstitials that block the user, no ads that look like app controls. Checked 2026-12-09, https://support.google.com/googleplay/android-developer/answer/9857753
 
 ### 3.4 Advertising ID
@@ -35,8 +35,8 @@ So: derive every answer from what the build contains and what the code does, sho
 **Play requirement.**
 
 - Answer yes if the app or any bundled SDK uses the advertising ID. Apps targeting Android 13 or higher need `com.google.android.gms.permission.AD_ID` in the manifest when the ID is used, and the Google Mobile Ads SDK usually merges that in.
-- Answer from the build: `aapt dump permissions app.apk | grep AD_ID`, then confirm from the dependency list which SDK pulled it in. A permission present because an SDK merged it in still means the answer is yes.
-- Checked 2026-12-09, https://support.google.com/googleplay/android-developer/answer/6048248
+- Answer from the build: `aapt dump permissions app.apk | grep AD_ID`, then confirm from the dependency list which SDK pulled it in. A merged permission is evidence that the artifact permits access, not proof that the SDK uses the value in every configuration. Trace the originating SDK and its actual use/configuration before declaring. If the app or a bundled SDK uses the ID by default or in an active configuration, answer Yes. If unknown, record UNRESOLVED as a pre-submission hold and resolve it before submitting; do not remove the permission merely to make the declaration pass.
+- Checked 2026-12-12, https://support.google.com/googleplay/android-developer/answer/6048248
 
 ### 3.5 Financial features declaration
 
